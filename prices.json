@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "updated": "2026-12-30",
+  "currency": "USD",
+  "prices": [
+    {"provider": "openai", "model": "gpt-5.6-luna", "input_per_1m": 0.2, "cached_per_1m": 0.02, "output_per_1m": 1.2, "long_threshold": 272000, "long_input_per_1m": 0.4, "long_cached_per_1m": 0.04, "cache_write_per_1m": 0.25, "long_cache_write_per_1m": 0.5, "long_output_per_1m": 1.8},
+    {"provider": "openai", "model": "gpt-5.6-terra", "input_per_1m": 2.0, "cached_per_1m": 0.2, "output_per_1m": 12.0, "long_threshold": 272000, "long_input_per_1m": 4.0, "long_cached_per_1m": 0.4, "cache_write_per_1m": 2.5, "long_cache_write_per_1m": 5.0, "long_output_per_1m": 18.0},
+    {"provider": "openai", "model": "gpt-5.6-sol", "input_per_1m": 5.0, "cached_per_1m": 0.5, "output_per_1m": 30.0, "long_threshold": 272000, "long_input_per_1m": 10.0, "long_cached_per_1m": 1.0, "cache_write_per_1m": 6.25, "long_cache_write_per_1m": 12.5, "long_output_per_1m": 45.0},
+    {"provider": "openai", "model": "gpt-6-luna", "input_per_1m": 0.1, "cached_per_1m": 0.01, "output_per_1m": 0.5, "long_threshold": 272000, "long_input_per_1m": 0.2, "long_cached_per_1m": 0.02, "cache_write_per_1m": 0.125, "long_cache_write_per_1m": 0.25, "long_output_per_1m": 0.75},
+    {"provider": "openai", "model": "gpt-6.1-terra", "input_per_1m": 1.0, "cached_per_1m": 0.05, "output_per_1m": 5.0, "long_threshold": 272000, "long_input_per_1m": 2.0, "long_cached_per_1m": 0.1, "cache_write_per_1m": 1.25, "long_cache_write_per_1m": 2.5, "long_output_per_1m": 7.5},
+    {"provider": "openai", "model": "gpt-6.2-sol", "input_per_1m": 2.0, "cached_per_1m": 0.1, "output_per_1m": 10.0, "long_threshold": 272000, "long_input_per_1m": 4.0, "long_cached_per_1m": 0.2, "cache_write_per_1m": 2.5, "long_cache_write_per_1m": 5.0, "long_output_per_1m": 15.0},
+    {"provider": "openai", "model": "gpt-6.2-astra", "input_per_1m": 8.0, "cached_per_1m": 0.4, "output_per_1m": 40.0, "long_threshold": 272000, "long_input_per_1m": 16.0, "long_cached_per_1m": 0.8, "cache_write_per_1m": 10.0, "long_cache_write_per_1m": 20.0, "long_output_per_1m": 60.0},
+    {"provider": "openai", "model": "gpt-image-2.6-flare", "input_per_1m": 5.0, "cached_per_1m": 1.25, "image_input_per_1m": 8.0, "output_per_1m": 30.0},
+    {"provider": "openai", "model": "gpt-image-2.6-sunburst", "input_per_1m": 5.0, "cached_per_1m": 1.25, "image_input_per_1m": 8.0, "output_per_1m": 30.0},
+    {"provider": "openai", "model": "gpt-transcribe", "per_minute": 0.0045},
+    {"provider": "openai", "model": "text-embedding-3-small", "input_per_1m": 0.02},
+    {"provider": "openai", "model": "text-embedding-3-large", "input_per_1m": 0.13},
+    {"provider": "deepseek", "model": "deepseek-flash", "input_per_1m": 0.15, "cached_per_1m": 0.003, "output_per_1m": 0.6, "peak_multiplier": 2.0},
+    {"provider": "deepseek", "model": "deepseek-v4-pro", "input_per_1m": 0.66, "cached_per_1m": 0.022, "output_per_1m": 1.98, "peak_multiplier": 2.0}
+  ]
+}
